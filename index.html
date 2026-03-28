@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adaptive UI using AI/HCI</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Adaptive UI Demo</h1>
+      <p>Interface adjusts based on user behavior and preferences.</p>
+    </header>
+
+    <main>
+      <section id="user-preferences">
+        <h2>Set Your Preferences</h2>
+        <label for="theme">Choose Theme:</label>
+        <select id="theme">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+
+        <label for="font-size">Font Size:</label>
+        <input type="range" id="font-size" min="12" max="24" value="16" />
+
+        <button id="apply-settings">Apply Settings</button>
+      </section>
+
+      <section id="adaptive-content">
+        <h2>Adaptive Content</h2>
+        <p id="content">
+          Welcome! This interface will adapt based on your interactions.
+        </p>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="ai/ai_logic.js"></script>
+  </body>
+</html>
